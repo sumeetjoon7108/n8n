@@ -1,0 +1,8 @@
+# System
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets & Sensitive Data
+manifests/secrets.yaml
+manifests/DetailsOfInfra.md

@@ -1,0 +1,8 @@
+apiVersion: networking.gke.io/v1
+kind: ManagedCertificate
+metadata:
+  name: n8n-certificate
+  namespace: n8n
+spec:
+  domains:
+    - REPLACE_WITH_YOUR_DOMAIN # e.g., n8n.example.com

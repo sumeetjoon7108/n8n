@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: n8n-config
+  namespace: n8n
+data:
+  DB_TYPE: "postgresdb"
+  DB_POSTGRESDB_HOST: "127.0.0.1" # Using Cloud SQL Proxy sidecar
+  DB_POSTGRESDB_PORT: "5432"
+  DB_POSTGRESDB_DATABASE: "n8n"
+  DB_POSTGRESDB_USER: "n8nadmin"
+  N8N_PORT: "5678"
+  N8N_PROTOCOL: "http"
+  NODE_ENV: "production"
+  WEBHOOK_URL: "http://34.131.108.174/"
+  N8N_SECURE_COOKIE: "false"
